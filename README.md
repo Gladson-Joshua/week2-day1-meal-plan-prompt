@@ -56,6 +56,17 @@ FOR block B, which you can paste over the FOR block to reproduce run 2:
 - Staple preference: mostly millets (ragi, jowar), rice at lunch
 ```
 
+## Screenshots
+Two runs of the same prompt in the terminal with `ollama run gemma4:e2b`:
+
+**Run 1**
+
+![Run 1](screenshots/7%20Day%20Meal%20Plan.png)
+
+**Run 2**
+
+![Run 2](screenshots/7%20Day%20Meal%20Plan_Updated.png)
+
 ## How to run it
 The prompt works in any AI chat tool: paste the whole file in. I ran it locally with [Ollama](https://ollama.com) and `gemma4:e2b` on a laptop with a 6 GB RTX 3050. Each run took about 20 seconds.
 
